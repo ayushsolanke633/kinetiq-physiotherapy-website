@@ -1,0 +1,896 @@
+/* ==========================================================================
+   KINETIQ About Page — Editorial Layout & Responsive Styles
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. About Hero
+   -------------------------------------------------------------------------- */
+.about-hero {
+  background-color: var(--color-ivory);
+  padding-top: clamp(3rem, 5.5vw, 4.75rem);
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: center;
+}
+
+.about-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.about-hero-title {
+  font-size: clamp(2.85rem, 5.5vw, 4.95rem);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+  max-width: 11ch;
+}
+
+.about-hero-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--color-forest);
+}
+
+.about-hero-description {
+  max-width: 49ch;
+  font-size: clamp(1rem, 1.2vw, 1.125rem);
+  line-height: 1.72;
+  color: var(--color-text-muted);
+}
+
+.about-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin-top: 0.35rem;
+}
+
+.about-hero-jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.75rem;
+  width: 100%;
+  max-width: 34rem;
+  padding-top: 1.5rem;
+  margin-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-jump-link {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.about-jump-link:hover {
+  color: var(--color-forest);
+}
+
+.about-hero-media {
+  position: relative;
+}
+
+.about-hero-frame-accent {
+  position: absolute;
+  top: -1rem;
+  right: -1rem;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  border: 1px solid rgba(217, 167, 123, 0.55);
+  pointer-events: none;
+}
+
+.about-hero-image-frame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  width: 100%;
+}
+
+.about-hero-image {
+  transition: transform 700ms var(--ease-editorial);
+}
+
+.about-hero-media:hover .about-hero-image {
+  transform: scale(1.02);
+}
+
+.about-hero-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.85rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.about-hero-caption-accent {
+  color: var(--color-forest);
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------
+   2. Our Story
+   -------------------------------------------------------------------------- */
+.story-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: center;
+}
+
+.story-media {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.story-image-frame {
+  aspect-ratio: 3 / 4;
+  max-height: 620px;
+}
+
+.story-image {
+  object-position: center 20%;
+}
+
+.story-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.story-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.story-pull-quote {
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--color-sand);
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--color-forest);
+  max-width: 34ch;
+}
+
+.story-paragraphs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  max-width: 56ch;
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   3. Mission & Vision
+   -------------------------------------------------------------------------- */
+.mv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  margin-top: clamp(2.5rem, 4.5vw, 3.5rem);
+}
+
+.mv-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  padding: clamp(2.25rem, 4vw, 3.5rem);
+  border-top: 3px solid var(--color-forest);
+  transition: transform var(--transition-medium);
+}
+
+.mv-card:hover {
+  transform: translateY(-3px);
+}
+
+.mv-card-light {
+  background-color: var(--color-white);
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  border-left: 1px solid var(--border-subtle);
+  color: var(--color-text);
+}
+
+.mv-card-dark {
+  background-color: var(--color-forest);
+  border-top-color: var(--color-sand);
+  color: var(--color-ivory);
+}
+
+.mv-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.mv-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.mv-card-light .mv-label {
+  color: var(--color-forest);
+}
+
+.mv-card-dark .mv-label {
+  color: var(--color-sand);
+}
+
+.mv-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 2px;
+}
+
+.mv-card-light .mv-icon {
+  background-color: var(--color-sage-soft);
+  color: var(--color-forest);
+}
+
+.mv-card-dark .mv-icon {
+  background-color: rgba(243, 244, 235, 0.1);
+  color: var(--color-sand);
+}
+
+.mv-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.7rem, 2.5vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.mv-card-dark .mv-title {
+  color: var(--color-ivory);
+}
+
+.mv-description {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  max-width: 46ch;
+}
+
+.mv-card-light .mv-description {
+  color: var(--color-text-muted);
+}
+
+.mv-card-dark .mv-description {
+  color: var(--color-text-on-dark-muted);
+}
+
+/* --------------------------------------------------------------------------
+   4. Our Expertise (Editorial Hairline Index Layout)
+   -------------------------------------------------------------------------- */
+.expertise-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: start;
+}
+
+.expertise-intro {
+  position: sticky;
+  top: calc(var(--header-height) + 2.5rem);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.expertise-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.expertise-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr) auto;
+  gap: 1.25rem 1.5rem;
+  align-items: start;
+  padding: clamp(1.5rem, 2.8vw, 2.1rem) 0.5rem clamp(1.5rem, 2.8vw, 2.1rem) 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  transition: background-color var(--transition-fast);
+}
+
+.expertise-row::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--color-sand);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform var(--transition-medium);
+}
+
+.expertise-row:hover {
+  background-color: var(--color-ivory);
+}
+
+.expertise-row:hover::before {
+  transform: scaleY(1);
+}
+
+.expertise-row-index {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-style: italic;
+  line-height: 1.2;
+  color: var(--color-forest);
+  padding-top: 0.15rem;
+}
+
+.expertise-row-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.expertise-row-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.expertise-row-icon {
+  display: inline-flex;
+  color: var(--color-forest);
+  flex-shrink: 0;
+}
+
+.expertise-row-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.45rem, 2vw, 1.75rem);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.expertise-row-description {
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: var(--color-text-muted);
+  max-width: 52ch;
+}
+
+.expertise-row-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  color: var(--color-forest);
+  border: 1px solid var(--border-subtle);
+  border-radius: 2px;
+  margin-top: 0.15rem;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.expertise-row:hover .expertise-row-link {
+  background-color: var(--color-forest);
+  border-color: var(--color-forest);
+  color: var(--color-ivory);
+}
+
+/* --------------------------------------------------------------------------
+   5. Treatment Philosophy (4-Stage Timeline)
+   -------------------------------------------------------------------------- */
+.philosophy-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(1.5rem, 2.8vw, 2.5rem);
+  margin-top: clamp(3rem, 5vw, 4.5rem);
+}
+
+.philosophy-stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-on-dark);
+}
+
+.philosophy-stage::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-sand);
+}
+
+.philosophy-stage-number {
+  font-family: var(--font-serif);
+  font-size: 2.9rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-sand);
+}
+
+.philosophy-stage-subtitle {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-sage);
+  margin-top: 0.25rem;
+}
+
+.philosophy-stage-title {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--color-ivory);
+}
+
+.philosophy-stage-description {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--color-text-on-dark-muted);
+}
+
+/* --------------------------------------------------------------------------
+   6. Shared Reused Component Scopes (Experts & Facilities)
+   Ensures About page stays visually self-contained without editing home.css
+   -------------------------------------------------------------------------- */
+.about-page .disclaimer-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: var(--color-text-muted);
+  background-color: var(--color-ivory);
+  border: 1px solid var(--border-subtle);
+}
+
+.about-page .experts-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3vw, 2.5rem);
+  margin-top: clamp(2.75rem, 4.5vw, 3.75rem);
+}
+
+.about-page .expert-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.about-page .expert-media {
+  position: relative;
+}
+
+.about-page .expert-photo-frame {
+  aspect-ratio: 3 / 4;
+}
+
+.about-page .expert-photo {
+  object-position: center top;
+  transition: transform 650ms var(--ease-editorial);
+}
+
+.about-page .expert-card:hover .expert-photo {
+  transform: scale(1.025);
+}
+
+.about-page .expert-badge {
+  position: absolute;
+  left: 0.85rem;
+  bottom: 0.85rem;
+  padding: 0.32rem 0.65rem;
+  background-color: rgba(243, 244, 235, 0.94);
+  color: var(--color-forest);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.about-page .expert-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.2rem;
+}
+
+.about-page .expert-role {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-forest);
+}
+
+.about-page .expert-name {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.about-page .expert-bio {
+  margin-top: 0.2rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--color-text-muted);
+}
+
+.about-page .facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.75rem, 3vw, 2.5rem);
+  margin-top: clamp(2.75rem, 4.5vw, 3.75rem);
+}
+
+.about-page .facility-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.about-page .facility-card-featured {
+  grid-column: 1 / -1;
+}
+
+.about-page .facility-image-frame {
+  aspect-ratio: 4 / 3;
+}
+
+.about-page .facility-card-featured .facility-image-frame {
+  aspect-ratio: 16 / 9;
+  max-height: 540px;
+}
+
+.about-page .facility-image {
+  transition: transform 700ms var(--ease-editorial);
+}
+
+.about-page .facility-card:hover .facility-image {
+  transform: scale(1.02);
+}
+
+.about-page .facility-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-top: 0.2rem;
+  max-width: 58ch;
+}
+
+.about-page .facility-card-featured .facility-body {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 2rem;
+  max-width: none;
+  align-items: baseline;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.about-page .facility-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 2.1vw, 1.9rem);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.about-page .facility-description {
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   7. Why Choose KINETIQ
+   -------------------------------------------------------------------------- */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(2rem, 3.5vw, 3rem) clamp(1.75rem, 3vw, 2.75rem);
+  margin-top: clamp(2.75rem, 4.5vw, 4rem);
+  padding-top: clamp(2rem, 3.5vw, 2.75rem);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.why-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.why-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-forest);
+  border-radius: 2px;
+  margin-bottom: 0.25rem;
+}
+
+.why-title {
+  font-family: var(--font-serif);
+  font-size: 1.48rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.why-description {
+  font-size: 0.9375rem;
+  line-height: 1.68;
+  color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   9. Patient Care Approach
+   -------------------------------------------------------------------------- */
+.care-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: start;
+}
+
+.care-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.care-image-frame {
+  aspect-ratio: 4 / 3;
+}
+
+.care-list {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.care-item {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: 1.15rem;
+  align-items: start;
+  padding-block: clamp(1.35rem, 2.2vw, 1.85rem);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.care-item-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background-color: var(--color-white);
+  border: 1px solid var(--border-subtle);
+  color: var(--color-forest);
+  border-radius: 2px;
+  margin-top: 0.1rem;
+}
+
+.care-item-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.care-item-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.care-item-description {
+  font-size: 0.95rem;
+  line-height: 1.66;
+  color: var(--color-text-muted);
+  max-width: 52ch;
+}
+
+/* --------------------------------------------------------------------------
+   10. Closing CTA
+   -------------------------------------------------------------------------- */
+.about-cta-section {
+  background-color: var(--color-forest);
+  color: var(--color-ivory);
+  padding-block: clamp(4.5rem, 7.5vw, 6.5rem);
+  border-top: 3px solid var(--color-sand);
+}
+
+.about-cta-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) auto;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: end;
+}
+
+.about-cta-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 44rem;
+}
+
+.about-cta-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.25rem, 4.5vw, 3.85rem);
+  font-weight: 500;
+  line-height: 1.06;
+  color: var(--color-ivory);
+}
+
+.about-cta-title em {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--color-sand);
+}
+
+.about-cta-description {
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: var(--color-text-on-dark-muted);
+  max-width: 50ch;
+}
+
+.about-cta-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.about-cta-note {
+  font-size: 0.8125rem;
+  color: rgba(243, 244, 235, 0.72);
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints (1024px, 768px, 640px, 430px, 375px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1120px) {
+  .philosophy-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2.75rem;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 960px) {
+  .about-hero-grid,
+  .story-grid,
+  .expertise-layout,
+  .care-grid {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+  }
+
+  .about-hero-title {
+    max-width: 14ch;
+  }
+
+  .about-hero-frame-accent {
+    display: none;
+  }
+
+  .story-image-frame {
+    aspect-ratio: 4 / 3;
+    max-height: 460px;
+  }
+
+  .expertise-intro {
+    position: static;
+  }
+
+  .about-page .experts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-cta-inner {
+    grid-template-columns: 1fr;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .mv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page .facilities-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page .facility-card-featured .facility-body {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .about-hero-actions .btn {
+    width: 100%;
+  }
+
+  .expertise-row {
+    grid-template-columns: 2.25rem minmax(0, 1fr);
+    padding-inline: 0.5rem;
+  }
+
+  .expertise-row-link {
+    display: none;
+  }
+
+  .philosophy-timeline,
+  .why-grid,
+  .about-page .experts-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-cta-actions,
+  .about-cta-actions .btn {
+    width: 100%;
+  }
+}
